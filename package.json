@@ -1,0 +1,17 @@
+{
+  "name": "threekit-thumbnail-helper",
+  "private": true,
+  "scripts": {
+    "build:config": "node scripts/generate-config.js",
+    "start": "node scripts/generate-config.js && npx serve .",
+    "thumbnails": "node scripts/generate-config.js && node scripts/generate-thumbnails.js",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.59.0",
+    "oxlint": "^1.74.0"
+  }
+}

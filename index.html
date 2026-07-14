@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Threekit Thumbnail Helper</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>Threekit Thumbnail Helper</h1>
+        <div class="status" id="status">Loading Threekit player…</div>
+      </header>
+
+      <div id="player" class="player"></div>
+
+      <div class="controls">
+        <button id="snapshotBtn" disabled>Create Thumbnail</button>
+        <input type="text" id="filenameInput" placeholder="Image name (optional)" />
+        <button id="downloadBtn" disabled>Download</button>
+      </div>
+
+      <div class="preview" id="previewWrap" hidden>
+        <p>Preview</p>
+        <img id="previewImg" alt="Thumbnail preview" />
+      </div>
+    </div>
+
+    <script src="https://preview.threekit.com/app/js/threekit-player.js"></script>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
